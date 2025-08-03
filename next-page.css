@@ -1,0 +1,144 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: powderblue;
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0; left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  padding-top: 40px;
+  z-index: 1;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #d81b60;
+  margin-bottom: 20px;
+  text-shadow: #ad1457 2px 2px 4px;
+}
+
+.cake-wrapper {
+  margin-top: 10px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  padding: 10px 39px;
+  font-size: 1.2em;
+  background-color: #eb8aae;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: #d81b60 0px 4px 8px;
+  transition: 0.3s ease;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+button:hover {
+  background-color: #ad1457;
+}
+
+.cake {
+  position: relative;
+  width: 150px;
+  height: 180px;
+}
+
+.plate {
+  position: absolute;
+  bottom: 0;
+  width: 180px;
+  height: 20px;
+  background: #bdbdbd;
+  border-radius: 10px;
+  left: -15px;
+}
+
+.layer {
+  position: absolute;
+  width: 150px;
+  height: 40px;
+  background: #ff8a80;
+  border-radius: 8px;
+}
+
+.layer-bottom { bottom: 20px; }
+.layer-middle { bottom: 60px; background: #ff5252; }
+.layer-top { bottom: 100px; background: #e91e63; }
+
+.icing {
+  position: absolute;
+  width: 150px;
+  height: 20px;
+  background: #f8bbd0;
+  border-radius: 10px;
+  bottom: 120px;
+  z-index: 2;
+}
+
+.candle {
+  position: absolute;
+  width: 10px;
+  height: 30px;
+  background: #ff7043;
+  top: 0;
+  left: 70px;
+  z-index: 3;
+}
+
+.flame {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: gold;
+  border-radius: 50%;
+  top: -12px;
+  left: -1px;
+  animation: flicker 0.2s infinite;
+}
+
+@keyframes flicker {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.ribbons {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  color: turquoise;
+}
+
+.ribbon {
+  position: absolute;
+  width: 8px;
+  height: 30px;
+  background-color: #f06292;
+  border-radius: 3px;
+  animation: drop linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes drop {
+  0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
